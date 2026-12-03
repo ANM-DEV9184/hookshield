@@ -1,0 +1,33 @@
+{
+  "name": "hookshield",
+  "version": "0.1.0",
+  "description": "One command to give Claude Code safety hooks: block rm -rf, force pushes, .env reads and migration edits, auto-format edits, and run your checks before the agent says it's done.",
+  "type": "module",
+  "bin": {
+    "hookshield": "bin/hookshield.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "hooks",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "pack:capafy": "rm -rf dist/capafy && mkdir -p dist/capafy/hookshield && cp -R bin src hooks README.md LICENSE package.json dist/capafy/hookshield/ && cp capafy/SKILL.md dist/capafy/hookshield/ && (cd dist/capafy && zip -qr hookshield-capafy.zip hookshield)"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "hooks",
+    "ai-agent",
+    "guardrails",
+    "safety",
+    "agentic-coding"
+  ],
+  "license": "MIT"
+}
