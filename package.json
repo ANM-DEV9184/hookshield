@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "One command to give Claude Code safety hooks: block rm -rf, force pushes, .env reads and migration edits, auto-format edits, and run your checks before the agent says it's done.",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ANM-DEV9184/hookshield.git"
+  },
+  "homepage": "https://github.com/ANM-DEV9184/hookshield#readme",
+  "bugs": {
+    "url": "https://github.com/ANM-DEV9184/hookshield/issues"
+  },
   "bin": {
     "hookshield": "bin/hookshield.mjs"
   },
